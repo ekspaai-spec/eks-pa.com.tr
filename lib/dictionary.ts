@@ -169,6 +169,8 @@ export interface Dictionary {
     vmsDescription: string
     visionTitle: string
     visionDescription: string
+    enterpriseTitle: string
+    enterpriseDescription: string
     productEyebrow: string
     productTitle: string
     productDescription: string
@@ -403,6 +405,9 @@ const tr: Dictionary = {
     visionTitle: 'Vision QA iş başında nasıl çalışır?',
     visionDescription:
       'Kamera görüntüsünün nasıl sayım, kalite ve anomali kararına dönüştürüldüğünü ve sonuçların operasyona nasıl bildirildiğini izleyin.',
+    enterpriseTitle: 'Kurumsal yapay zekâ, iş süreçleri ve no-code operasyon',
+    enterpriseDescription:
+      'Kurumsal uygulamaların, iş süreçlerinin ve yapay zekâ destekli otomasyonun kod yazmadan tek bir operasyon katmanında nasıl birleştiğini izleyin.',
     productEyebrow: 'Ürün Demosu',
     productTitle: 'DASBase ile dijital arşiv',
     productDescription:
@@ -645,6 +650,9 @@ const en: Dictionary = {
     visionTitle: 'How does Vision QA work in the field?',
     visionDescription:
       'See how camera images are turned into counting, quality and anomaly decisions, and how results are reported back to operations.',
+    enterpriseTitle: 'Enterprise AI, business processes and no-code operations',
+    enterpriseDescription:
+      'See how enterprise applications, business processes and AI-driven automation come together in a single operations layer without writing code.',
     productEyebrow: 'Product Demo',
     productTitle: 'Digital archiving with DASBase',
     productDescription:
