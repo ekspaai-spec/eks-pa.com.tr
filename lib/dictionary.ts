@@ -171,6 +171,8 @@ export interface Dictionary {
     visionDescription: string
     enterpriseTitle: string
     enterpriseDescription: string
+    automationTitle: string
+    automationDescription: string
     productEyebrow: string
     productTitle: string
     productDescription: string
@@ -408,6 +410,9 @@ const tr: Dictionary = {
     enterpriseTitle: 'Kurumsal yapay zekâ, iş süreçleri ve no-code operasyon',
     enterpriseDescription:
       'Kurumsal uygulamaların, iş süreçlerinin ve yapay zekâ destekli otomasyonun kod yazmadan tek bir operasyon katmanında nasıl birleştiğini izleyin.',
+    automationTitle: 'AIPS: Yapay zekâ destekli satın alma katmanı',
+    automationDescription:
+      'Satın alma süreçlerinin yapay zekâ ve robotik otomasyonla talepten onaya kadar uçtan uca nasıl yürütüldüğünü izleyin.',
     productEyebrow: 'Ürün Demosu',
     productTitle: 'DASBase ile dijital arşiv',
     productDescription:
@@ -653,6 +658,9 @@ const en: Dictionary = {
     enterpriseTitle: 'Enterprise AI, business processes and no-code operations',
     enterpriseDescription:
       'See how enterprise applications, business processes and AI-driven automation come together in a single operations layer without writing code.',
+    automationTitle: 'AIPS: The AI-powered procurement layer',
+    automationDescription:
+      'See how procurement runs end to end, from request to approval, with AI and robotic process automation.',
     productEyebrow: 'Product Demo',
     productTitle: 'Digital archiving with DASBase',
     productDescription:

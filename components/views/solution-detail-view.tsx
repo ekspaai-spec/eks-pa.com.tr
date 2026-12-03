@@ -79,22 +79,34 @@ export function SolutionDetailView({ locale, slug }: { locale: Locale; slug: str
           title={d.video.visionTitle}
           description={d.video.visionDescription}
           poster=""
-src="https://www.youtube-nocookie.com/embed/XGs8FxOB3UA?si=f2gJpMKeA4K9kk52&cc_load_policy=0&vq=hd1080&playsinline=1"
-  embed
-  />
-  )}
+          src="https://www.youtube-nocookie.com/embed/XGs8FxOB3UA?si=f2gJpMKeA4K9kk52&cc_load_policy=0&vq=hd1080&playsinline=1"
+          embed
+        />
+      )}
 
-  {solution.slug === 'kurumsal-uygulamalar-ve-entegrasyon' && (
-  <VideoBlock
-  locale={locale}
-  eyebrow={d.video.solutionEyebrow}
-  title={d.video.enterpriseTitle}
-  description={d.video.enterpriseDescription}
-  poster=""
-  src="https://www.youtube-nocookie.com/embed/J3c8giY0PW4?cc_load_policy=0&vq=hd1080&playsinline=1"
-  embed
-  />
-  )}
+      {solution.slug === 'kurumsal-uygulamalar-ve-entegrasyon' && (
+        <VideoBlock
+          locale={locale}
+          eyebrow={d.video.solutionEyebrow}
+          title={d.video.enterpriseTitle}
+          description={d.video.enterpriseDescription}
+          poster=""
+          src="https://www.youtube-nocookie.com/embed/J3c8giY0PW4?cc_load_policy=0&vq=hd1080&playsinline=1"
+          embed
+        />
+      )}
+
+      {solution.slug === 'akilli-surec-otomasyonu' && (
+        <VideoBlock
+          locale={locale}
+          eyebrow={d.video.solutionEyebrow}
+          title={d.video.automationTitle}
+          description={d.video.automationDescription}
+          poster=""
+          src="https://www.youtube-nocookie.com/embed/qnNKF5aOLvY?cc_load_policy=0&vq=hd1080&playsinline=1"
+          embed
+        />
+      )}
 
       <CtaBand
         locale={locale}
