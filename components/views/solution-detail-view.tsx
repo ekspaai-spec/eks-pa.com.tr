@@ -60,6 +60,18 @@ export function SolutionDetailView({ locale, slug }: { locale: Locale; slug: str
         />
       )}
 
+      {solution.slug === 'video-yonetimi-ve-guvenlik-operasyonlari' && (
+        <VideoBlock
+          locale={locale}
+          eyebrow={d.video.solutionEyebrow}
+          title={d.video.vmsTitle}
+          description={d.video.vmsDescription}
+          poster=""
+          src="https://www.youtube-nocookie.com/embed/J5WOdj_ylyE?si=E1TVyEt3bQRuOmPD&cc_load_policy=0&vq=hd1080&playsinline=1"
+          embed
+        />
+      )}
+
       <CtaBand
         locale={locale}
         title={

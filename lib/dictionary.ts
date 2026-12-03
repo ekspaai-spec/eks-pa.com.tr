@@ -165,6 +165,8 @@ export interface Dictionary {
     solutionEyebrow: string
     solutionTitle: string
     solutionDescription: string
+    vmsTitle: string
+    vmsDescription: string
     productEyebrow: string
     productTitle: string
     productDescription: string
@@ -393,6 +395,9 @@ const tr: Dictionary = {
     solutionTitle: 'Dijital Arşiv nasıl çalışır?',
     solutionDescription:
       'Kağıt ve dağınık belgeyi güvenli, aranabilir ve denetlenebilir kurumsal bilgiye dönüştüren uçtan uca akışı izleyin.',
+    vmsTitle: 'VultureEye iş başında nasıl çalışır?',
+    vmsDescription:
+      'Kameralardan gelen görüntünün tek bir operasyon ekranında nasıl izlendiğini, olaylara nasıl müdahale edildiğini ve kayıtların nasıl yönetildiğini izleyin.',
     productEyebrow: 'Ürün Demosu',
     productTitle: 'DASBase ile dijital arşiv',
     productDescription:
@@ -629,6 +634,9 @@ const en: Dictionary = {
     solutionTitle: 'How does the Digital Archive work?',
     solutionDescription:
       'Watch the end-to-end flow that turns paper and scattered documents into secure, searchable and auditable enterprise knowledge.',
+    vmsTitle: 'How does VultureEye work in the field?',
+    vmsDescription:
+      'See how camera feeds are monitored from a single operations screen, how incidents are handled and how recordings are managed.',
     productEyebrow: 'Product Demo',
     productTitle: 'Digital archiving with DASBase',
     productDescription:
