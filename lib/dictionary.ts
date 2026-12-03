@@ -167,6 +167,8 @@ export interface Dictionary {
     solutionDescription: string
     vmsTitle: string
     vmsDescription: string
+    visionTitle: string
+    visionDescription: string
     productEyebrow: string
     productTitle: string
     productDescription: string
@@ -398,6 +400,9 @@ const tr: Dictionary = {
     vmsTitle: 'VultureEye iş başında nasıl çalışır?',
     vmsDescription:
       'Kameralardan gelen görüntünün tek bir operasyon ekranında nasıl izlendiğini, olaylara nasıl müdahale edildiğini ve kayıtların nasıl yönetildiğini izleyin.',
+    visionTitle: 'Vision QA iş başında nasıl çalışır?',
+    visionDescription:
+      'Kamera görüntüsünün nasıl sayım, kalite ve anomali kararına dönüştürüldüğünü ve sonuçların operasyona nasıl bildirildiğini izleyin.',
     productEyebrow: 'Ürün Demosu',
     productTitle: 'DASBase ile dijital arşiv',
     productDescription:
@@ -637,6 +642,9 @@ const en: Dictionary = {
     vmsTitle: 'How does VultureEye work in the field?',
     vmsDescription:
       'See how camera feeds are monitored from a single operations screen, how incidents are handled and how recordings are managed.',
+    visionTitle: 'How does Vision QA work in the field?',
+    visionDescription:
+      'See how camera images are turned into counting, quality and anomaly decisions, and how results are reported back to operations.',
     productEyebrow: 'Product Demo',
     productTitle: 'Digital archiving with DASBase',
     productDescription:

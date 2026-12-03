@@ -72,6 +72,18 @@ export function SolutionDetailView({ locale, slug }: { locale: Locale; slug: str
         />
       )}
 
+      {solution.slug === 'yapay-zeka-ve-goruntu-isleme' && (
+        <VideoBlock
+          locale={locale}
+          eyebrow={d.video.solutionEyebrow}
+          title={d.video.visionTitle}
+          description={d.video.visionDescription}
+          poster=""
+          src="https://www.youtube-nocookie.com/embed/XGs8FxOB3UA?si=f2gJpMKeA4K9kk52&cc_load_policy=0&vq=hd1080&playsinline=1"
+          embed
+        />
+      )}
+
       <CtaBand
         locale={locale}
         title={
