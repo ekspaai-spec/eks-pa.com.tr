@@ -55,6 +55,8 @@ export function SolutionDetailView({ locale, slug }: { locale: Locale; slug: str
           title={d.video.solutionTitle}
           description={d.video.solutionDescription}
           poster="/images/dijital-arsiv-video-poster.png"
+          src="https://www.youtube-nocookie.com/embed/kwpfiUib--0?si=bdr8GoW_L2pqzEMv&cc_load_policy=0&vq=hd1080&playsinline=1"
+          embed
         />
       )}
 
