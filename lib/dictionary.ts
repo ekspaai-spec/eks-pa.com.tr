@@ -173,6 +173,8 @@ export interface Dictionary {
     enterpriseDescription: string
     automationTitle: string
     automationDescription: string
+    identityTitle: string
+    identityDescription: string
     productEyebrow: string
     productTitle: string
     productDescription: string
@@ -412,7 +414,11 @@ const tr: Dictionary = {
       'Kurumsal uygulamaların, iş süreçlerinin ve yapay zekâ destekli otomasyonun kod yazmadan tek bir operasyon katmanında nasıl birleştiğini izleyin.',
     automationTitle: 'AIPS: Yapay zekâ destekli satın alma katmanı',
     automationDescription:
-      'Satın alma süreçlerinin yapay zekâ ve robotik otomasyonla talepten onaya kadar uçtan uca nasıl yürütüldüğünü izleyin.',
+        'Satın alma süreçlerinin yapay zekâ ve robotik otomasyonla talepten onaya kadar uçtan uca nasıl yürütüldüğünü izleyin.',
+      identityTitle: 'eBioKEC: Biyometrik kimlik doğrulama',
+      identityDescription:
+        'Kimlik kartı okuma ve biyometrik doğrulamanın tek bir akışta, denetim iziyle birlikte nasıl çalıştığını izleyin.',
+
     productEyebrow: 'Ürün Demosu',
     productTitle: 'DASBase ile dijital arşiv',
     productDescription:
@@ -660,7 +666,11 @@ const en: Dictionary = {
       'See how enterprise applications, business processes and AI-driven automation come together in a single operations layer without writing code.',
     automationTitle: 'AIPS: The AI-powered procurement layer',
     automationDescription:
-      'See how procurement runs end to end, from request to approval, with AI and robotic process automation.',
+        'See how procurement runs end to end, from request to approval, with AI and robotic process automation.',
+      identityTitle: 'eBioKEC: Biometric identity verification',
+      identityDescription:
+        'See how ID card reading and biometric verification work together in a single flow with a full audit trail.',
+
     productEyebrow: 'Product Demo',
     productTitle: 'Digital archiving with DASBase',
     productDescription:

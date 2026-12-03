@@ -108,6 +108,18 @@ export function SolutionDetailView({ locale, slug }: { locale: Locale; slug: str
         />
       )}
 
+      {solution.slug === 'dijital-kimlik-biyometri-ve-erisim' && (
+        <VideoBlock
+          locale={locale}
+          eyebrow={d.video.solutionEyebrow}
+          title={d.video.identityTitle}
+          description={d.video.identityDescription}
+          poster=""
+          src="https://www.youtube-nocookie.com/embed/CYVlslfMgJ0?cc_load_policy=0&vq=hd1080&playsinline=1"
+          embed
+        />
+      )}
+
       <CtaBand
         locale={locale}
         title={
